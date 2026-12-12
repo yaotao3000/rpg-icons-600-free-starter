@@ -1,0 +1,489 @@
+{
+  "image": "IconSet_Free.png",
+  "columns": 16,
+  "cell_size": 32,
+  "origin": "top-left",
+  "blank_index": 0,
+  "icons": [
+    {
+      "index": 1,
+      "id": "weapons-longsword",
+      "x": 32,
+      "y": 0,
+      "column": 1,
+      "row": 0
+    },
+    {
+      "index": 2,
+      "id": "weapons-dagger",
+      "x": 64,
+      "y": 0,
+      "column": 2,
+      "row": 0
+    },
+    {
+      "index": 3,
+      "id": "weapons-bearded-axe",
+      "x": 96,
+      "y": 0,
+      "column": 3,
+      "row": 0
+    },
+    {
+      "index": 4,
+      "id": "weapons-recurve-bow",
+      "x": 128,
+      "y": 0,
+      "column": 4,
+      "row": 0
+    },
+    {
+      "index": 5,
+      "id": "weapons-crystal-staff",
+      "x": 160,
+      "y": 0,
+      "column": 5,
+      "row": 0
+    },
+    {
+      "index": 6,
+      "id": "armor-great-helm",
+      "x": 192,
+      "y": 0,
+      "column": 6,
+      "row": 0
+    },
+    {
+      "index": 7,
+      "id": "armor-winged-helm",
+      "x": 224,
+      "y": 0,
+      "column": 7,
+      "row": 0
+    },
+    {
+      "index": 8,
+      "id": "armor-riding-boots",
+      "x": 256,
+      "y": 0,
+      "column": 8,
+      "row": 0
+    },
+    {
+      "index": 9,
+      "id": "armor-kite-shield",
+      "x": 288,
+      "y": 0,
+      "column": 9,
+      "row": 0
+    },
+    {
+      "index": 10,
+      "id": "armor-gem-ring",
+      "x": 320,
+      "y": 0,
+      "column": 10,
+      "row": 0
+    },
+    {
+      "index": 11,
+      "id": "supplies-healing-potion",
+      "x": 352,
+      "y": 0,
+      "column": 11,
+      "row": 0
+    },
+    {
+      "index": 12,
+      "id": "supplies-mana-potion",
+      "x": 384,
+      "y": 0,
+      "column": 12,
+      "row": 0
+    },
+    {
+      "index": 13,
+      "id": "supplies-wheat",
+      "x": 416,
+      "y": 0,
+      "column": 13,
+      "row": 0
+    },
+    {
+      "index": 14,
+      "id": "supplies-stew-bowl",
+      "x": 448,
+      "y": 0,
+      "column": 14,
+      "row": 0
+    },
+    {
+      "index": 15,
+      "id": "supplies-copper-ore",
+      "x": 480,
+      "y": 0,
+      "column": 15,
+      "row": 0
+    },
+    {
+      "index": 16,
+      "id": "magic-fire",
+      "x": 0,
+      "y": 32,
+      "column": 0,
+      "row": 1
+    },
+    {
+      "index": 17,
+      "id": "magic-ice",
+      "x": 32,
+      "y": 32,
+      "column": 1,
+      "row": 1
+    },
+    {
+      "index": 18,
+      "id": "magic-lightning",
+      "x": 64,
+      "y": 32,
+      "column": 2,
+      "row": 1
+    },
+    {
+      "index": 19,
+      "id": "magic-holy-light",
+      "x": 96,
+      "y": 32,
+      "column": 3,
+      "row": 1
+    },
+    {
+      "index": 20,
+      "id": "magic-mana-shield",
+      "x": 128,
+      "y": 32,
+      "column": 4,
+      "row": 1
+    },
+    {
+      "index": 21,
+      "id": "exploration-town-marker",
+      "x": 160,
+      "y": 32,
+      "column": 5,
+      "row": 1
+    },
+    {
+      "index": 22,
+      "id": "exploration-port-marker",
+      "x": 192,
+      "y": 32,
+      "column": 6,
+      "row": 1
+    },
+    {
+      "index": 23,
+      "id": "exploration-castle-marker",
+      "x": 224,
+      "y": 32,
+      "column": 7,
+      "row": 1
+    },
+    {
+      "index": 24,
+      "id": "exploration-dungeon-marker",
+      "x": 256,
+      "y": 32,
+      "column": 8,
+      "row": 1
+    },
+    {
+      "index": 25,
+      "id": "exploration-waystone-marker",
+      "x": 288,
+      "y": 32,
+      "column": 9,
+      "row": 1
+    },
+    {
+      "index": 26,
+      "id": "interface-backpack",
+      "x": 320,
+      "y": 32,
+      "column": 10,
+      "row": 1
+    },
+    {
+      "index": 27,
+      "id": "interface-settings-gear",
+      "x": 352,
+      "y": 32,
+      "column": 11,
+      "row": 1
+    },
+    {
+      "index": 28,
+      "id": "interface-manual-save",
+      "x": 384,
+      "y": 32,
+      "column": 12,
+      "row": 1
+    },
+    {
+      "index": 29,
+      "id": "interface-gamepad",
+      "x": 416,
+      "y": 32,
+      "column": 13,
+      "row": 1
+    },
+    {
+      "index": 30,
+      "id": "interface-favorites",
+      "x": 448,
+      "y": 32,
+      "column": 14,
+      "row": 1
+    },
+    {
+      "index": 31,
+      "id": "creatures-mage",
+      "x": 480,
+      "y": 32,
+      "column": 15,
+      "row": 1
+    },
+    {
+      "index": 32,
+      "id": "creatures-skull",
+      "x": 0,
+      "y": 64,
+      "column": 0,
+      "row": 2
+    },
+    {
+      "index": 33,
+      "id": "creatures-slime",
+      "x": 32,
+      "y": 64,
+      "column": 1,
+      "row": 2
+    },
+    {
+      "index": 34,
+      "id": "creatures-dragon",
+      "x": 64,
+      "y": 64,
+      "column": 2,
+      "row": 2
+    },
+    {
+      "index": 35,
+      "id": "creatures-wolf",
+      "x": 96,
+      "y": 64,
+      "column": 3,
+      "row": 2
+    },
+    {
+      "index": 36,
+      "id": "buildings-blacksmith-shop",
+      "x": 128,
+      "y": 64,
+      "column": 4,
+      "row": 2
+    },
+    {
+      "index": 37,
+      "id": "buildings-windmill",
+      "x": 160,
+      "y": 64,
+      "column": 5,
+      "row": 2
+    },
+    {
+      "index": 38,
+      "id": "buildings-market-stall",
+      "x": 192,
+      "y": 64,
+      "column": 6,
+      "row": 2
+    },
+    {
+      "index": 39,
+      "id": "buildings-greenhouse",
+      "x": 224,
+      "y": 64,
+      "column": 7,
+      "row": 2
+    },
+    {
+      "index": 40,
+      "id": "buildings-observatory",
+      "x": 256,
+      "y": 64,
+      "column": 8,
+      "row": 2
+    },
+    {
+      "index": 41,
+      "id": "dungeon-iron-key",
+      "x": 288,
+      "y": 64,
+      "column": 9,
+      "row": 2
+    },
+    {
+      "index": 42,
+      "id": "dungeon-skeleton-key",
+      "x": 320,
+      "y": 64,
+      "column": 10,
+      "row": 2
+    },
+    {
+      "index": 43,
+      "id": "dungeon-lever",
+      "x": 352,
+      "y": 64,
+      "column": 11,
+      "row": 2
+    },
+    {
+      "index": 44,
+      "id": "dungeon-wall-torch",
+      "x": 384,
+      "y": 64,
+      "column": 12,
+      "row": 2
+    },
+    {
+      "index": 45,
+      "id": "dungeon-compass",
+      "x": 416,
+      "y": 64,
+      "column": 13,
+      "row": 2
+    },
+    {
+      "index": 46,
+      "id": "rewards-coin-stack",
+      "x": 448,
+      "y": 64,
+      "column": 14,
+      "row": 2
+    },
+    {
+      "index": 47,
+      "id": "rewards-royal-crown",
+      "x": 480,
+      "y": 64,
+      "column": 15,
+      "row": 2
+    },
+    {
+      "index": 48,
+      "id": "rewards-trophy",
+      "x": 0,
+      "y": 96,
+      "column": 0,
+      "row": 3
+    },
+    {
+      "index": 49,
+      "id": "rewards-quest-scroll",
+      "x": 32,
+      "y": 96,
+      "column": 1,
+      "row": 3
+    },
+    {
+      "index": 50,
+      "id": "rewards-reward-chest",
+      "x": 64,
+      "y": 96,
+      "column": 2,
+      "row": 3
+    },
+    {
+      "index": 51,
+      "id": "companions-warhorse",
+      "x": 96,
+      "y": 96,
+      "column": 3,
+      "row": 3
+    },
+    {
+      "index": 52,
+      "id": "companions-griffin",
+      "x": 128,
+      "y": 96,
+      "column": 4,
+      "row": 3
+    },
+    {
+      "index": 53,
+      "id": "companions-snow-owl",
+      "x": 160,
+      "y": 96,
+      "column": 5,
+      "row": 3
+    },
+    {
+      "index": 54,
+      "id": "companions-dragon-egg",
+      "x": 192,
+      "y": 96,
+      "column": 6,
+      "row": 3
+    },
+    {
+      "index": 55,
+      "id": "companions-riding-saddle",
+      "x": 224,
+      "y": 96,
+      "column": 7,
+      "row": 3
+    },
+    {
+      "index": 56,
+      "id": "town-campfire",
+      "x": 256,
+      "y": 96,
+      "column": 8,
+      "row": 3
+    },
+    {
+      "index": 57,
+      "id": "town-ridge-tent",
+      "x": 288,
+      "y": 96,
+      "column": 9,
+      "row": 3
+    },
+    {
+      "index": 58,
+      "id": "town-smith-anvil",
+      "x": 320,
+      "y": 96,
+      "column": 10,
+      "row": 3
+    },
+    {
+      "index": 59,
+      "id": "town-bubbling-cauldron",
+      "x": 352,
+      "y": 96,
+      "column": 11,
+      "row": 3
+    },
+    {
+      "index": 60,
+      "id": "town-caravan-wagon",
+      "x": 384,
+      "y": 96,
+      "column": 12,
+      "row": 3
+    }
+  ]
+}
