@@ -30,6 +30,13 @@ Center an 80 × 80 Light icon over a 128 × 128 frame. That leaves 24 px on each
 
 Small Hours created these vector paths and procedural frames. AI assisted with SVG paths, code and documentation. The preview is a capture of this starter's Godot inventory.
 
+## More RPG Icons, Playable UI & 0% AI 3D Kits
+
+- **[Interactive Asset Playground & Live 3D Showroom](https://small-hours-assets.vercel.app/playground)** — test 15 playable browser RPG UI & icon demos plus 3 live WebGL 3D worlds.
+- **[256 Hand-Painted RPG Icons Mega Bundle (4 Packs — $9.99, Save 59%)](https://itch.io/s/237689/256-hand-painted-rpg-icons-mega-bundle-4-packs)** — includes Fantasy Items, Dark Gothic Horror, Cozy Farming/Bakery, and Fantasy Skill & Spell Icons (`$4.99` each individually).
+- **[Complete 5-Pack RPG & UI Creator Bundle ($19.99, Save 64%)](https://itch.io/s/236918/small-hours-complete-rpg-ui-creator-bundle-5-packs)** — Lantern & Parchment Fantasy UI, Orbital Deck Sci-Fi UI, 64 Fantasy Icons, 12 Cozy Backgrounds, and 48 Roguelike Card Art.
+- **[Free 0% AI Stylized 3D Starter on Fab ($0)](https://small-hours-assets.vercel.app/free-scifi-station-starter)** — 12 procedural Blender 3D modular pieces (2m grid, 2K PBR, commercial license).
+
 ## License
 
 [MIT](LICENSE) for code and documentation. [CC BY 4.0](CREDITS.md) for the starter assets. Commercial use is welcome with the applicable notices. See the [copyable credit](CREDITS.md).
